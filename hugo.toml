@@ -1,0 +1,12 @@
+baseURL = "/"
+languageCode = "pt-br"
+title = "Nia Cruz 🖤 Latina Cutie"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  version = "1.0.0"
+  description = "Hey I'm Nia aka Estefania 🌹 I'm 25, aventureira, safada e super picante quando estou excitada"
